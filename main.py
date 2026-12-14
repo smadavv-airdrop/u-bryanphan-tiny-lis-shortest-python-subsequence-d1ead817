@@ -4,9 +4,8 @@ i=os.environ.get('MAKEFUN_INPUT_DIR','/input')+'/'
 o=os.environ.get('MAKEFUN_OUTPUT_DIR','/output')+'/'
 f=os.listdir(i)[0]
 d=[*map(int,open(i+f).read().split())]
-p=0;r=[]
-for _ in range(d[p]):
-    p+=1
+p=1;r=[]
+for _ in range(d[0]):
     n=d[p];p+=1
     T=[]
     for x in d[p:p+n]:
